@@ -4,7 +4,7 @@ HangryWolf is a game which allows you to create scenes from your favorite fairit
 The game is aimed at tablets and other mobile devices, both iOS and android platforms.
 
 Personas:
-[HangryWolf personas ](http://hangrywolf7156.blogspot.com.ee/2016/02/ga-11-creating-personas.html)
+[HangryWolf personas ](http://hangrywolfdlg.blogspot.com.ee/2016/02/ga-11-creating-personas.html)
 
 Scenarios:
 [Bonding with siblings](http://hangrywolfdlg.blogspot.com/2016/02/bonding-with-siblings-scenario.html)
